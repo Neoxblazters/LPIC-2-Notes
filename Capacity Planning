@@ -1,4 +1,5 @@
+200.1 Measure and Troubleshoot Resource Usage
+> Measure memory usage
 
-# **Topic 200: Capacity Planning**
-
-### **200.1 Measure and Troubleshoot Resource Usage**
+- vmstat show virtual memory status
+For periodic check with interval you can use `vmstat 2 5`
